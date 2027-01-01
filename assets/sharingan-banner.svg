@@ -191,12 +191,12 @@
   <g class="mono" font-size="12">
     <rect x="48" y="242" width="152" height="34" rx="8" fill="#14090b" stroke="#dc2626" stroke-opacity="0.55"/>
     <circle cx="66" cy="259" r="4" fill="#ef4444"/>
-    <text id="chip-downloads" x="78" y="263" fill="#fecaca" font-weight="700">898 DOWNLOADS</text>
+    <text id="chip-downloads" x="78" y="263" fill="#fecaca" font-weight="700">958 DOWNLOADS</text>
 
     <rect x="212" y="242" width="144" height="34" rx="8" fill="#14090b" stroke="#3f3f46"/>
-    <text id="chip-contribs" x="228" y="263" fill="#e4e4e7" font-weight="600">106 CONTRIBS</text>
+    <text id="chip-contribs" x="228" y="263" fill="#e4e4e7" font-weight="600">109 CONTRIBS</text>
 
     <rect x="368" y="242" width="142" height="34" rx="8" fill="#14090b" stroke="#3f3f46"/>
-    <text id="chip-repos" x="384" y="263" fill="#e4e4e7" font-weight="600">8 PUBLIC REPOS</text>
+    <text id="chip-repos" x="384" y="263" fill="#e4e4e7" font-weight="600">9 PUBLIC REPOS</text>
   </g>
 </svg>
