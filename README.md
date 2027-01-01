@@ -11,7 +11,7 @@
   <p>
     <img src="https://komarev.com/ghpvc/?username=Amaterasu106&label=GENJUTSU_VIEWS&color=991B1B&style=flat-square" alt="Git Profile Views" />
     <a href="#-release-download-graph">
-      <img src="https://img.shields.io/badge/APK_DOWNLOADS-858-09090B?style=flat-square&logo=android&logoColor=EF4444" alt="Total APK Downloads" />
+      <img src="https://img.shields.io/badge/APK_DOWNLOADS-898-09090B?style=flat-square&logo=android&logoColor=EF4444" alt="Total APK Downloads" />
     </a>
     <a href="https://github.com/Amaterasu106?tab=repositories">
       <img src="https://img.shields.io/badge/REPOSITORIES-8-09090B?style=flat-square&logo=github&logoColor=EF4444" alt="Repositories" />

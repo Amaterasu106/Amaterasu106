@@ -42,7 +42,7 @@
     <text x="28" y="38" fill="#ef4444" font-size="12" font-weight="700" letter-spacing="1.8">AMATERASU RELEASE DOWNLOAD GRAPH</text>
     <text x="28" y="58" fill="#a1a1aa" font-size="12">Live GitHub Releases APK telemetry across 6 shipped applications</text>
 
-    <text x="1092" y="42" fill="#fafafa" font-size="26" font-weight="800" text-anchor="end">858</text>
+    <text x="1092" y="42" fill="#fafafa" font-size="26" font-weight="800" text-anchor="end">898</text>
     <text x="1092" y="60" fill="#f87171" font-size="11.5" font-weight="700" text-anchor="end">TOTAL APK DOWNLOADS</text>
   </g>
 
@@ -64,7 +64,7 @@
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.00s" repeatCount="indefinite"/>
               </circle>
 
-              <text x="585" y="111" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">266</text>
+              <text x="585" y="111" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">278</text>
               <text x="635" y="111" fill="#f87171" font-size="12" text-anchor="end">31.0%</text>
             </g>
             
@@ -73,15 +73,15 @@
               <text x="28" y="167" fill="#71717a" font-size="11.5">v1.0.0 · Kotlin</text>
 
               <rect x="176" y="144" width="330" height="18" rx="6" fill="#14090b" stroke="#3f1016" stroke-width="1"/>
-              <rect x="176" y="144" width="268" height="18" rx="6" fill="url(#flameBar)">
-                <animate attributeName="width" from="0" to="268" dur="0.95s" begin="0.12s" fill="freeze"/>
+              <rect x="176" y="144" width="261" height="18" rx="6" fill="url(#flameBar)">
+                <animate attributeName="width" from="0" to="261" dur="0.95s" begin="0.12s" fill="freeze"/>
               </rect>
-              <circle cx="439" cy="153" r="3" fill="#fecaca">
+              <circle cx="432" cy="153" r="3" fill="#fecaca">
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.12s" repeatCount="indefinite"/>
               </circle>
 
-              <text x="585" y="157" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">216</text>
-              <text x="635" y="157" fill="#f87171" font-size="12" text-anchor="end">25.2%</text>
+              <text x="585" y="157" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">220</text>
+              <text x="635" y="157" fill="#f87171" font-size="12" text-anchor="end">24.5%</text>
             </g>
             
             <g>
@@ -89,14 +89,14 @@
               <text x="28" y="213" fill="#71717a" font-size="11.5">v1.5.0 · Kotlin</text>
 
               <rect x="176" y="190" width="330" height="18" rx="6" fill="#14090b" stroke="#3f1016" stroke-width="1"/>
-              <rect x="176" y="190" width="201" height="18" rx="6" fill="url(#flameBar)">
-                <animate attributeName="width" from="0" to="201" dur="0.95s" begin="0.24s" fill="freeze"/>
+              <rect x="176" y="190" width="202" height="18" rx="6" fill="url(#flameBar)">
+                <animate attributeName="width" from="0" to="202" dur="0.95s" begin="0.24s" fill="freeze"/>
               </rect>
-              <circle cx="372" cy="199" r="3" fill="#fecaca">
+              <circle cx="373" cy="199" r="3" fill="#fecaca">
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.24s" repeatCount="indefinite"/>
               </circle>
 
-              <text x="585" y="203" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">162</text>
+              <text x="585" y="203" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">170</text>
               <text x="635" y="203" fill="#f87171" font-size="12" text-anchor="end">18.9%</text>
             </g>
             
@@ -105,15 +105,15 @@
               <text x="28" y="259" fill="#71717a" font-size="11.5">v1.0.0 · Kotlin</text>
 
               <rect x="176" y="236" width="330" height="18" rx="6" fill="#14090b" stroke="#3f1016" stroke-width="1"/>
-              <rect x="176" y="236" width="149" height="18" rx="6" fill="url(#flameBar)">
-                <animate attributeName="width" from="0" to="149" dur="0.95s" begin="0.36s" fill="freeze"/>
+              <rect x="176" y="236" width="153" height="18" rx="6" fill="url(#flameBar)">
+                <animate attributeName="width" from="0" to="153" dur="0.95s" begin="0.36s" fill="freeze"/>
               </rect>
-              <circle cx="320" cy="245" r="3" fill="#fecaca">
+              <circle cx="324" cy="245" r="3" fill="#fecaca">
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.36s" repeatCount="indefinite"/>
               </circle>
 
-              <text x="585" y="249" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">120</text>
-              <text x="635" y="249" fill="#f87171" font-size="12" text-anchor="end">14.0%</text>
+              <text x="585" y="249" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">129</text>
+              <text x="635" y="249" fill="#f87171" font-size="12" text-anchor="end">14.4%</text>
             </g>
             
             <g>
@@ -121,15 +121,15 @@
               <text x="28" y="305" fill="#71717a" font-size="11.5">v1.0.0 · Java</text>
 
               <rect x="176" y="282" width="330" height="18" rx="6" fill="#14090b" stroke="#3f1016" stroke-width="1"/>
-              <rect x="176" y="282" width="79" height="18" rx="6" fill="url(#flameBar)">
-                <animate attributeName="width" from="0" to="79" dur="0.95s" begin="0.48s" fill="freeze"/>
+              <rect x="176" y="282" width="84" height="18" rx="6" fill="url(#flameBar)">
+                <animate attributeName="width" from="0" to="84" dur="0.95s" begin="0.48s" fill="freeze"/>
               </rect>
-              <circle cx="250" cy="291" r="3" fill="#fecaca">
+              <circle cx="255" cy="291" r="3" fill="#fecaca">
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.48s" repeatCount="indefinite"/>
               </circle>
 
-              <text x="585" y="295" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">64</text>
-              <text x="635" y="295" fill="#f87171" font-size="12" text-anchor="end">7.5%</text>
+              <text x="585" y="295" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">71</text>
+              <text x="635" y="295" fill="#f87171" font-size="12" text-anchor="end">7.9%</text>
             </g>
             
             <g>
@@ -137,15 +137,15 @@
               <text x="28" y="351" fill="#71717a" font-size="11.5">v1.0.0 · JavaScript</text>
 
               <rect x="176" y="328" width="330" height="18" rx="6" fill="#14090b" stroke="#3f1016" stroke-width="1"/>
-              <rect x="176" y="328" width="37" height="18" rx="6" fill="url(#flameBar)">
-                <animate attributeName="width" from="0" to="37" dur="0.95s" begin="0.60s" fill="freeze"/>
+              <rect x="176" y="328" width="36" height="18" rx="6" fill="url(#flameBar)">
+                <animate attributeName="width" from="0" to="36" dur="0.95s" begin="0.60s" fill="freeze"/>
               </rect>
-              <circle cx="208" cy="337" r="3" fill="#fecaca">
+              <circle cx="207" cy="337" r="3" fill="#fecaca">
                 <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.60s" repeatCount="indefinite"/>
               </circle>
 
               <text x="585" y="341" fill="#fafafa" font-size="13" font-weight="700" text-anchor="end">30</text>
-              <text x="635" y="341" fill="#f87171" font-size="12" text-anchor="end">3.5%</text>
+              <text x="635" y="341" fill="#f87171" font-size="12" text-anchor="end">3.3%</text>
             </g>
             
   </g>
@@ -158,34 +158,34 @@
       <line x1="704" y1="222" x2="1088" y2="222"/>
       <line x1="704" y1="315" x2="1088" y2="315"/>
     </g>
-    <text x="698" y="134" fill="#71717a" font-size="11" text-anchor="end">858</text>
-    <text x="698" y="226" fill="#71717a" font-size="11" text-anchor="end">429</text>
+    <text x="698" y="134" fill="#71717a" font-size="11" text-anchor="end">898</text>
+    <text x="698" y="226" fill="#71717a" font-size="11" text-anchor="end">449</text>
     <text x="698" y="319" fill="#71717a" font-size="11" text-anchor="end">0</text>
 
-    <polygon points="716.0,315 716.0,308.5 787.2,294.7 858.4,237.4 929.6,202.4 1000.8,155.9 1072.0,130.0 1072.0,315" fill="url(#areaFill)"/>
-    <polyline points="716.0,308.5 787.2,294.7 858.4,237.4 929.6,202.4 1000.8,155.9 1072.0,130.0" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="draw-line"/>
+    <polygon points="716.0,315 716.0,308.8 787.2,294.2 858.4,236.9 929.6,201.9 1000.8,156.6 1072.0,130.0 1072.0,315" fill="url(#areaFill)"/>
+    <polyline points="716.0,308.8 787.2,294.2 858.4,236.9 929.6,201.9 1000.8,156.6 1072.0,130.0" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="draw-line"/>
     
-            <circle cx="716.0" cy="308.5" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
+            <circle cx="716.0" cy="308.8" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
               <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
             </circle>
             <text x="716.0" y="335" fill="#a1a1aa" font-size="11" text-anchor="middle">FinTrack</text>
             
-            <circle cx="787.2" cy="294.7" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
+            <circle cx="787.2" cy="294.2" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
               <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.25s" repeatCount="indefinite"/>
             </circle>
             <text x="787.2" y="335" fill="#a1a1aa" font-size="11" text-anchor="middle">Expressi</text>
             
-            <circle cx="858.4" cy="237.4" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
+            <circle cx="858.4" cy="236.9" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
               <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.50s" repeatCount="indefinite"/>
             </circle>
             <text x="858.4" y="335" fill="#a1a1aa" font-size="11" text-anchor="middle">Notely</text>
             
-            <circle cx="929.6" cy="202.4" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
+            <circle cx="929.6" cy="201.9" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
               <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="0.75s" repeatCount="indefinite"/>
             </circle>
             <text x="929.6" y="335" fill="#a1a1aa" font-size="11" text-anchor="middle">blend</text>
             
-            <circle cx="1000.8" cy="155.9" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
+            <circle cx="1000.8" cy="156.6" r="4.5" fill="#ef4444" stroke="#ef4444" stroke-width="2.5">
               <animate attributeName="r" values="4.5;6.5;4.5" dur="2.4s" begin="1.00s" repeatCount="indefinite"/>
             </circle>
             <text x="1000.8" y="335" fill="#a1a1aa" font-size="11" text-anchor="middle">OneMail</text>
@@ -200,6 +200,6 @@
   <!-- FOOTER METADATA -->
   <g class="mono" font-size="11.5">
     <text x="28" y="372" fill="#71717a">Source: api.github.com/repos/Amaterasu106/*/releases</text>
-    <text x="1092" y="372" fill="#71717a" text-anchor="end">Auto-synced: 2026-12-31 19:41 UTC</text>
+    <text x="1092" y="372" fill="#71717a" text-anchor="end">Auto-synced: 2027-01-01 06:08 UTC</text>
   </g>
 </svg>
