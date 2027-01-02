@@ -52,7 +52,7 @@
 | [**Calthing**](https://github.com/Amaterasu106/Calthing) | `Kotlin` `Compose` `Room` | Nothing OS × Material 3 Expressive dot-matrix calculator with zero ads & zero permissions | [`v1.0.0`](https://github.com/Amaterasu106/Calthing/releases) |
 | [**ExpressiveCalc**](https://github.com/Amaterasu106/ExpressiveCalc) | `Java` `Material 3` `Android` | Scientific, programmer, unit converter & finance calculator with 8 live themes | [`v1.0.0`](https://github.com/Amaterasu106/ExpressiveCalc/releases) |
 | [**FinTrackApp**](https://github.com/Amaterasu106/FinTrackApp) / [**FinTrack**](https://github.com/Amaterasu106/FinTrack) | `React` `Express` `MongoDB` `Capacitor` | Personal money ledger with numpad entry, trash recovery, UPI wall & Admin Console | [`v1.0.0`](https://github.com/Amaterasu106/FinTrackApp/releases) |
-| **NexusLMS** | `React` `Tailwind CSS` `Vercel` | Modular learning management platform with lesson progress tracking & interactive quizzes | [Demo](https://smart-lms-smoky.vercel.app/) |
+
 | **Wayland & UI Rice** | `CachyOS` `Hyprland` `Niri` `Quickshell` | Custom multi-compositor Linux workspaces, QML widgets & tactile UI motion systems | — |
 
 <img src="./assets/tsukuyomi-divider.svg" alt="Tsukuyomi Mangekyō Divider" width="100%" />
